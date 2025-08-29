@@ -4,12 +4,12 @@ A secure, command-line password manager built with Python, SQLAlchemy, and encry
 
 ## Features
 
-- 🔐 **Secure Authentication**: User registration and login with hashed passwords
-- 🔒 **Password Encryption**: All stored passwords are encrypted using Fernet encryption
-- 📊 **Database Management**: SQLAlchemy ORM
-- 🎯 **Full CRUD Operations**: Create, Read, Update, and Delete credentials
-- 🎨 **User-Friendly CLI**: Clean, intuitive command-line interface
-- 📝 **Notes Support**: Add optional notes to your credentials
+-  **Secure Authentication**: User registration and login with hashed passwords
+-  **Password Encryption**: All stored passwords are encrypted using Fernet encryption
+-  **Database Management**: SQLAlchemy ORM
+-  **Full CRUD Operations**: Create, Read, Update, and Delete credentials
+-  **User-Friendly CLI**: Clean, intuitive command-line interface
+-  **Notes Support**: Add optional notes to your credentials
 
 ## Project Structure
 
@@ -102,7 +102,7 @@ pipenv run python -c "from cli.interface import main; main()"
 ### Example Workflow
 
 ```
-🔐 Welcome to SecureKey CLI Password Manager!
+ Welcome to SecureKey CLI Password Manager!
 ==================================================
 
 Please choose an option:
@@ -112,14 +112,14 @@ Please choose an option:
 
 > 1
 
-📝 Create a new account
+ Create a new account
 -------------------------
 Enter username: john_doe
 Enter password: [hidden]
 Confirm password: [hidden]
-✅ Account created successfully! Welcome, john_doe!
+ Account created successfully! Welcome, john_doe!
 
-👤 Logged in as: john_doe
+ Logged in as: john_doe
 ========================================
 Please select an option:
 1. Add a new password
@@ -136,7 +136,7 @@ Service name (e.g., GitHub, Gmail): GitHub
 Username for this service: john_doe
 Password: [hidden]
 Notes (optional): Work account
-✅ Password for 'GitHub' saved successfully!
+ Password for 'GitHub' saved successfully!
 ```
 
 ## Technical Implementation
